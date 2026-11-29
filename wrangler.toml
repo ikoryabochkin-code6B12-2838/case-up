@@ -1,0 +1,8 @@
+name = "case-up"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "case-up-db"
+database_id = "f946552e-d74e-44c8-b2f8-81677e0ab1fb"
